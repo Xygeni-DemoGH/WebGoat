@@ -31,7 +31,7 @@ jobs:
 
   xygeni-scan:
     runs-on: ubuntu-latest
-    name: Xygeni Scan
+    name: Xygeni Scan Block
     needs: build
     steps:
       - name: Checkout
